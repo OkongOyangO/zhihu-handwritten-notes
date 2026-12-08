@@ -5,14 +5,23 @@ each as the original handwritten pages and as a LaTeX-typeset version (slips in 
 
 | Note | Zhihu | Handwritten | LaTeX |
 |---|---|---|---|
+| 量子多体入门尝试｜二次量子化、平均场近似、绘景、时序关联函数、线性响应理论与Kubo Formalism (2021-08-17) | [p/400805743](https://zhuanlan.zhihu.com/p/400805743) | [PDF](manybody_intro/manybody_intro_handwritten.pdf) | [PDF](manybody_intro/manybody_intro_latex.pdf) |
+| 关于格林函数の一二事 (2021-10-12) | [p/420673005](https://zhuanlan.zhihu.com/p/420673005) | [PDF](greens_function/greens_function_handwritten.pdf) | [PDF](greens_function/greens_function_latex.pdf) |
+| 物理 学 家 用固体磁性指南（bushi (2021-10-15) | [p/421672565](https://zhuanlan.zhihu.com/p/421672565) | [PDF](magnetism_guide/magnetism_guide_handwritten.pdf) | [PDF](magnetism_guide/magnetism_guide_latex.pdf) |
 | 冷原子物理Note(1)｜单原子光谱 & 二体问题 (2021-12-02) | [p/440330055](https://zhuanlan.zhihu.com/p/440330055) | [PDF](coldatom_01/coldatom_01_handwritten.pdf) | [PDF](coldatom_01/coldatom_01_latex.pdf) |
 | 冷原子物理Note(2)｜相互作用玻色子体系 (2021-12-03) | [p/440803750](https://zhuanlan.zhihu.com/p/440803750) | [PDF](coldatom_02/coldatom_02_handwritten.pdf) | [PDF](coldatom_02/coldatom_02_latex.pdf) |
 | 冷原子物理Note(3)｜相互作用费米子体系 (2021-12-06) | [p/441667308](https://zhuanlan.zhihu.com/p/441667308) | [PDF](coldatom_03/coldatom_03_handwritten.pdf) | [PDF](coldatom_03/coldatom_03_latex.pdf) |
 | 冷原子物理Note(4)｜光晶格与拓扑绝缘体 (2021-12-07) | [p/442180621](https://zhuanlan.zhihu.com/p/442180621) | [PDF](coldatom_04/coldatom_04_handwritten.pdf) | [PDF](coldatom_04/coldatom_04_latex.pdf) |
+| 非厄米物理note(1)｜非厄米物理学简介 (2021-12-07) | [p/442374945](https://zhuanlan.zhihu.com/p/442374945) | [PDF](nonhermitian_01/nonhermitian_01_handwritten.pdf) | [PDF](nonhermitian_01/nonhermitian_01_latex.pdf) |
+| “实验凝聚态选讲”课程笔记 (2021-12-11) | [p/444076517](https://zhuanlan.zhihu.com/p/444076517) | [PDF](expcm_course/expcm_course_handwritten.pdf) | [PDF](expcm_course/expcm_course_latex.pdf) |
 | 冷原子物理Note(5)｜Bose-Hubbard Model (2021-12-14) | [p/445129992](https://zhuanlan.zhihu.com/p/445129992) | [PDF](coldatom_05/coldatom_05_handwritten.pdf) | [PDF](coldatom_05/coldatom_05_latex.pdf) |
 | 冷原子物理Note(6)｜Fermi-Hubbard Model, Thermalization & Entanglement (2021-12-15) | [p/445130194](https://zhuanlan.zhihu.com/p/445130194) | [PDF](coldatom_06/coldatom_06_handwritten.pdf) | [PDF](coldatom_06/coldatom_06_latex.pdf) |
 | “冷原子物理”课程笔记（上） (2021-12-20) | [p/447752679](https://zhuanlan.zhihu.com/p/447752679) | [PDF](coldatom_course_1/coldatom_course_1_handwritten.pdf) | [PDF](coldatom_course_1/coldatom_course_1_latex.pdf) |
 | “冷原子物理”课程笔记（下） (2021-12-23) | [p/449174690](https://zhuanlan.zhihu.com/p/449174690) | [PDF](coldatom_course_2/coldatom_course_2_handwritten.pdf) | [PDF](coldatom_course_2/coldatom_course_2_latex.pdf) |
+| 高等量子力学Note(1)｜相对论量子力学 (2021-12-30) | [p/451532972](https://zhuanlan.zhihu.com/p/451532972) | [PDF](aqm_01/aqm_01_handwritten.pdf) | [PDF](aqm_01/aqm_01_latex.pdf) |
+| 高等量子力学Note(2)｜二次量子化 (2021-12-31) | [p/451967907](https://zhuanlan.zhihu.com/p/451967907) | [PDF](aqm_02/aqm_02_handwritten.pdf) | [PDF](aqm_02/aqm_02_latex.pdf) |
+| 高等量子力学Note(3)｜散射、角动量、Bell不等式、微扰和路径积分 (2022-01-03) | [p/452765118](https://zhuanlan.zhihu.com/p/452765118) | [PDF](aqm_03/aqm_03_handwritten.pdf) | [PDF](aqm_03/aqm_03_latex.pdf) |
+| 统计力学笔记｜期末速成版 (2022-01-07) | [p/454632478](https://zhuanlan.zhihu.com/p/454632478) | [PDF](statmech_crash/statmech_crash_handwritten.pdf) | [PDF](statmech_crash/statmech_crash_latex.pdf) |
 | 有限温度量子场论笔记(1)｜统计力学回顾&虚时路径积分初步 (2022-01-17) | [p/458676312](https://zhuanlan.zhihu.com/p/458676312) | [PDF](ftqft_01/ftqft_01_handwritten.pdf) | [PDF](ftqft_01/ftqft_01_latex.pdf) |
 | 有限温度量子场论笔记(2)｜虚时路径积分-中性标量场 (2022-01-18) | [p/459145961](https://zhuanlan.zhihu.com/p/459145961) | [PDF](ftqft_02/ftqft_02_handwritten.pdf) | [PDF](ftqft_02/ftqft_02_latex.pdf) |
 | 有限温度量子场论笔记(3)｜复标量场 (2022-01-24) | [p/460992931](https://zhuanlan.zhihu.com/p/460992931) | [PDF](ftqft_03/ftqft_03_handwritten.pdf) | [PDF](ftqft_03/ftqft_03_latex.pdf) |
