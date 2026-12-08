@@ -45,3 +45,5 @@ each as the original handwritten pages and as a LaTeX-typeset version (slips in 
 | 有限温度量子场论笔记(8)｜有限温格林函数与线性响应理论 (2022-05-09) | [p/511775693](https://zhuanlan.zhihu.com/p/511775693) | [PDF](ftqft_08/ftqft_08_handwritten.pdf) | [PDF](ftqft_08/ftqft_08_latex.pdf) |
 | 有限温度量子场论笔记(9)｜等离子体、BEC、BCS的集体激发与自发对称性破缺 (2022-05-20) | [p/517627086](https://zhuanlan.zhihu.com/p/517627086) | [PDF](ftqft_09/ftqft_09_handwritten.pdf) | [PDF](ftqft_09/ftqft_09_latex.pdf) |
 | 有限温度量子场论笔记(10)｜圈展开、费米场的对称性破缺、泛函重整化群 (2022-06-10) | [p/527223163](https://zhuanlan.zhihu.com/p/527223163) | [PDF](ftqft_10/ftqft_10_handwritten.pdf) | [PDF](ftqft_10/ftqft_10_latex.pdf) |
+| 量子场论中的拓扑（Altland CMPFT Chap.9 读书报告） (2022-06-19) | [p/530870173](https://zhuanlan.zhihu.com/p/530870173) | [PDF](altland_ch9/altland_ch9_handwritten.pdf) | [PDF](altland_ch9/altland_ch9_latex.pdf) |
+| 分数陈绝缘体(Fractional Chern Insulator) (2022-11-26) | [p/586913698](https://zhuanlan.zhihu.com/p/586913698) | [PDF](fci/fci_handwritten.pdf) | [PDF](fci/fci_latex.pdf) |
