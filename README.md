@@ -19,10 +19,15 @@ each as the original handwritten pages and as a LaTeX-typeset version (slips in 
 | 有限温度量子场论笔记(4)｜Dirac场和矢量场 (2022-02-14) | [p/467414194](https://zhuanlan.zhihu.com/p/467414194) | [PDF](ftqft_04/ftqft_04_handwritten.pdf) | [PDF](ftqft_04/ftqft_04_latex.pdf) |
 | 拓扑绝缘体note(1)｜从Dirac方程到边缘态 (2022-02-18) | [p/469284696](https://zhuanlan.zhihu.com/p/469284696) | [PDF](topoins_01/topoins_01_handwritten.pdf) | [PDF](topoins_01/topoins_01_latex.pdf) |
 | 拓扑绝缘体note(2)｜陈数与Z2拓扑不变量 (2022-02-21) | [p/470466041](https://zhuanlan.zhihu.com/p/470466041) | [PDF](topoins_02/topoins_02_handwritten.pdf) | [PDF](topoins_02/topoins_02_latex.pdf) |
+| 量子多体note(1)｜线性响应与格林函数 (2022-03-08) | [p/477550302](https://zhuanlan.zhihu.com/p/477550302) | [PDF](manybody_01/manybody_01_handwritten.pdf) | [PDF](manybody_01/manybody_01_latex.pdf) |
+| 量子多体note(2)｜格林函数求解多体系统 (2022-03-10) | [p/479000294](https://zhuanlan.zhihu.com/p/479000294) | [PDF](manybody_02/manybody_02_handwritten.pdf) | [PDF](manybody_02/manybody_02_latex.pdf) |
 | 群论note(1)｜子群、陪集、类、不变子群、商群、同构、同态 (2022-03-19) | [p/483721764](https://zhuanlan.zhihu.com/p/483721764) | [PDF](grouptheory_01/grouptheory_01_handwritten.pdf) | [PDF](grouptheory_01/grouptheory_01_latex.pdf) |
 | 群论note(2)｜有限群表示论基础 (2022-03-28) | [p/489186466](https://zhuanlan.zhihu.com/p/489186466) | [PDF](grouptheory_02/grouptheory_02_handwritten.pdf) | [PDF](grouptheory_02/grouptheory_02_latex.pdf) |
+| 量子多体note(3)｜相互作用体系格林函数的近似方法 (2022-04-14) | [p/498222996](https://zhuanlan.zhihu.com/p/498222996) | [PDF](manybody_03/manybody_03_handwritten.pdf) | [PDF](manybody_03/manybody_03_latex.pdf) |
 | 群论note(3)｜特征标理论、直积表示、广义投影算符 (2022-04-16) | [p/499715522](https://zhuanlan.zhihu.com/p/499715522) | [PDF](grouptheory_03/grouptheory_03_handwritten.pdf) | [PDF](grouptheory_03/grouptheory_03_latex.pdf) |
 | 群论note(4)｜SU(2)、SO(3)和角动量 (2022-04-18) | [p/500853747](https://zhuanlan.zhihu.com/p/500853747) | [PDF](grouptheory_04/grouptheory_04_handwritten.pdf) | [PDF](grouptheory_04/grouptheory_04_latex.pdf) |
+| 量子多体note(4)｜横场Ising模型和路径积分Formalism (2022-04-24) | [p/504382585](https://zhuanlan.zhihu.com/p/504382585) | [PDF](manybody_04/manybody_04_handwritten.pdf) | [PDF](manybody_04/manybody_04_latex.pdf) |
+| 量子多体note(5)｜多体系统正则形式和路径积分形式的Wick定理以及费曼图 (2022-04-28) | [p/506779939](https://zhuanlan.zhihu.com/p/506779939) | [PDF](manybody_05/manybody_05_handwritten.pdf) | [PDF](manybody_05/manybody_05_latex.pdf) |
 | 有限温度量子场论笔记(5)｜自由场虚时路径积分总结 (2022-05-03) | [p/508889318](https://zhuanlan.zhihu.com/p/508889318) | [PDF](ftqft_05/ftqft_05_handwritten.pdf) | [PDF](ftqft_05/ftqft_05_latex.pdf) |
 | 有限温度量子场论笔记(6)｜微扰论、有限温费曼图、有限温量子电动力学、有限温量子色动力学、重整化 (2022-05-07) | [p/510866401](https://zhuanlan.zhihu.com/p/510866401) | [PDF](ftqft_06/ftqft_06_handwritten.pdf) | [PDF](ftqft_06/ftqft_06_latex.pdf) |
 | 有限温度量子场论笔记(7)｜Resummation与Hard Thermal Loop近似 (2022-05-08) | [p/511268052](https://zhuanlan.zhihu.com/p/511268052) | [PDF](ftqft_07/ftqft_07_handwritten.pdf) | [PDF](ftqft_07/ftqft_07_latex.pdf) |
