@@ -5,7 +5,27 @@ each as the original handwritten pages and as a LaTeX-typeset version (slips in 
 
 | Note | Zhihu | Handwritten | LaTeX |
 |---|---|---|---|
+| 冷原子物理Note(1)｜单原子光谱 & 二体问题 (2021-12-02) | [p/440330055](https://zhuanlan.zhihu.com/p/440330055) | [PDF](coldatom_01/coldatom_01_handwritten.pdf) | [PDF](coldatom_01/coldatom_01_latex.pdf) |
+| 冷原子物理Note(2)｜相互作用玻色子体系 (2021-12-03) | [p/440803750](https://zhuanlan.zhihu.com/p/440803750) | [PDF](coldatom_02/coldatom_02_handwritten.pdf) | [PDF](coldatom_02/coldatom_02_latex.pdf) |
+| 冷原子物理Note(3)｜相互作用费米子体系 (2021-12-06) | [p/441667308](https://zhuanlan.zhihu.com/p/441667308) | [PDF](coldatom_03/coldatom_03_handwritten.pdf) | [PDF](coldatom_03/coldatom_03_latex.pdf) |
+| 冷原子物理Note(4)｜光晶格与拓扑绝缘体 (2021-12-07) | [p/442180621](https://zhuanlan.zhihu.com/p/442180621) | [PDF](coldatom_04/coldatom_04_handwritten.pdf) | [PDF](coldatom_04/coldatom_04_latex.pdf) |
+| 冷原子物理Note(5)｜Bose-Hubbard Model (2021-12-14) | [p/445129992](https://zhuanlan.zhihu.com/p/445129992) | [PDF](coldatom_05/coldatom_05_handwritten.pdf) | [PDF](coldatom_05/coldatom_05_latex.pdf) |
+| 冷原子物理Note(6)｜Fermi-Hubbard Model, Thermalization & Entanglement (2021-12-15) | [p/445130194](https://zhuanlan.zhihu.com/p/445130194) | [PDF](coldatom_06/coldatom_06_handwritten.pdf) | [PDF](coldatom_06/coldatom_06_latex.pdf) |
+| “冷原子物理”课程笔记（上） (2021-12-20) | [p/447752679](https://zhuanlan.zhihu.com/p/447752679) | [PDF](coldatom_course_1/coldatom_course_1_handwritten.pdf) | [PDF](coldatom_course_1/coldatom_course_1_latex.pdf) |
+| “冷原子物理”课程笔记（下） (2021-12-23) | [p/449174690](https://zhuanlan.zhihu.com/p/449174690) | [PDF](coldatom_course_2/coldatom_course_2_handwritten.pdf) | [PDF](coldatom_course_2/coldatom_course_2_latex.pdf) |
+| 有限温度量子场论笔记(1)｜统计力学回顾&虚时路径积分初步 (2022-01-17) | [p/458676312](https://zhuanlan.zhihu.com/p/458676312) | [PDF](ftqft_01/ftqft_01_handwritten.pdf) | [PDF](ftqft_01/ftqft_01_latex.pdf) |
+| 有限温度量子场论笔记(2)｜虚时路径积分-中性标量场 (2022-01-18) | [p/459145961](https://zhuanlan.zhihu.com/p/459145961) | [PDF](ftqft_02/ftqft_02_handwritten.pdf) | [PDF](ftqft_02/ftqft_02_latex.pdf) |
+| 有限温度量子场论笔记(3)｜复标量场 (2022-01-24) | [p/460992931](https://zhuanlan.zhihu.com/p/460992931) | [PDF](ftqft_03/ftqft_03_handwritten.pdf) | [PDF](ftqft_03/ftqft_03_latex.pdf) |
+| 有限温度量子场论笔记(4)｜Dirac场和矢量场 (2022-02-14) | [p/467414194](https://zhuanlan.zhihu.com/p/467414194) | [PDF](ftqft_04/ftqft_04_handwritten.pdf) | [PDF](ftqft_04/ftqft_04_latex.pdf) |
+| 拓扑绝缘体note(1)｜从Dirac方程到边缘态 (2022-02-18) | [p/469284696](https://zhuanlan.zhihu.com/p/469284696) | [PDF](topoins_01/topoins_01_handwritten.pdf) | [PDF](topoins_01/topoins_01_latex.pdf) |
+| 拓扑绝缘体note(2)｜陈数与Z2拓扑不变量 (2022-02-21) | [p/470466041](https://zhuanlan.zhihu.com/p/470466041) | [PDF](topoins_02/topoins_02_handwritten.pdf) | [PDF](topoins_02/topoins_02_latex.pdf) |
 | 群论note(1)｜子群、陪集、类、不变子群、商群、同构、同态 (2022-03-19) | [p/483721764](https://zhuanlan.zhihu.com/p/483721764) | [PDF](grouptheory_01/grouptheory_01_handwritten.pdf) | [PDF](grouptheory_01/grouptheory_01_latex.pdf) |
 | 群论note(2)｜有限群表示论基础 (2022-03-28) | [p/489186466](https://zhuanlan.zhihu.com/p/489186466) | [PDF](grouptheory_02/grouptheory_02_handwritten.pdf) | [PDF](grouptheory_02/grouptheory_02_latex.pdf) |
 | 群论note(3)｜特征标理论、直积表示、广义投影算符 (2022-04-16) | [p/499715522](https://zhuanlan.zhihu.com/p/499715522) | [PDF](grouptheory_03/grouptheory_03_handwritten.pdf) | [PDF](grouptheory_03/grouptheory_03_latex.pdf) |
 | 群论note(4)｜SU(2)、SO(3)和角动量 (2022-04-18) | [p/500853747](https://zhuanlan.zhihu.com/p/500853747) | [PDF](grouptheory_04/grouptheory_04_handwritten.pdf) | [PDF](grouptheory_04/grouptheory_04_latex.pdf) |
+| 有限温度量子场论笔记(5)｜自由场虚时路径积分总结 (2022-05-03) | [p/508889318](https://zhuanlan.zhihu.com/p/508889318) | [PDF](ftqft_05/ftqft_05_handwritten.pdf) | [PDF](ftqft_05/ftqft_05_latex.pdf) |
+| 有限温度量子场论笔记(6)｜微扰论、有限温费曼图、有限温量子电动力学、有限温量子色动力学、重整化 (2022-05-07) | [p/510866401](https://zhuanlan.zhihu.com/p/510866401) | [PDF](ftqft_06/ftqft_06_handwritten.pdf) | [PDF](ftqft_06/ftqft_06_latex.pdf) |
+| 有限温度量子场论笔记(7)｜Resummation与Hard Thermal Loop近似 (2022-05-08) | [p/511268052](https://zhuanlan.zhihu.com/p/511268052) | [PDF](ftqft_07/ftqft_07_handwritten.pdf) | [PDF](ftqft_07/ftqft_07_latex.pdf) |
+| 有限温度量子场论笔记(8)｜有限温格林函数与线性响应理论 (2022-05-09) | [p/511775693](https://zhuanlan.zhihu.com/p/511775693) | [PDF](ftqft_08/ftqft_08_handwritten.pdf) | [PDF](ftqft_08/ftqft_08_latex.pdf) |
+| 有限温度量子场论笔记(9)｜等离子体、BEC、BCS的集体激发与自发对称性破缺 (2022-05-20) | [p/517627086](https://zhuanlan.zhihu.com/p/517627086) | [PDF](ftqft_09/ftqft_09_handwritten.pdf) | [PDF](ftqft_09/ftqft_09_latex.pdf) |
+| 有限温度量子场论笔记(10)｜圈展开、费米场的对称性破缺、泛函重整化群 (2022-06-10) | [p/527223163](https://zhuanlan.zhihu.com/p/527223163) | [PDF](ftqft_10/ftqft_10_handwritten.pdf) | [PDF](ftqft_10/ftqft_10_latex.pdf) |
