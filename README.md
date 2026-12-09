@@ -5,6 +5,7 @@ each as the original handwritten pages and as a LaTeX-typeset version (slips in 
 
 | Note | Zhihu | Handwritten | LaTeX |
 |---|---|---|---|
+| 概率论note｜数学期望、特征函数、中心极限定理、随机过程简介 (2020-02-18) | [p/107610292](https://zhuanlan.zhihu.com/p/107610292) | [PDF](probability/probability_handwritten.pdf) | [PDF](probability/probability_latex.pdf) |
 | 量子力学note(1)｜量子力学基本原理、力学量的算符表示 (2020-02-22) | [p/108514448](https://zhuanlan.zhihu.com/p/108514448) | [PDF](qm_01/qm_01_handwritten.pdf) | [PDF](qm_01/qm_01_latex.pdf) |
 | 量子力学note(2)｜海森堡绘景、中心势场问题、WKB近似方法、散射理论 (2020-05-08) | [p/139096177](https://zhuanlan.zhihu.com/p/139096177) | [PDF](qm_02/qm_02_handwritten.pdf) | [PDF](qm_02/qm_02_latex.pdf) |
 | 基础拓扑学note(1)｜点集拓扑 (2020-11-13) | [p/287834705](https://zhuanlan.zhihu.com/p/287834705) | [PDF](topology_01/topology_01_handwritten.pdf) | [PDF](topology_01/topology_01_latex.pdf) |
