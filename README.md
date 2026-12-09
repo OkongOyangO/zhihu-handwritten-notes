@@ -11,9 +11,11 @@ each as the original handwritten pages and as a LaTeX-typeset version (slips in 
 | 数理方程note(1)｜二阶常微分方程级数解法、线性偏微分方程的通解 (2020-11-23) | [p/307939435](https://zhuanlan.zhihu.com/p/307939435) | [PDF](mathphys_01/mathphys_01_handwritten.pdf) | [PDF](mathphys_01/mathphys_01_latex.pdf) |
 | 基础拓扑学note(2)｜代数拓扑——同伦论、van Kampen定理、闭曲面基本群 (2020-12-01) | [p/323169271](https://zhuanlan.zhihu.com/p/323169271) | [PDF](topology_02/topology_02_handwritten.pdf) | [PDF](topology_02/topology_02_latex.pdf) |
 | 数理方程note(2)｜分离变量法、球函数、柱函数 (2021-01-14) | [p/344393525](https://zhuanlan.zhihu.com/p/344393525) | [PDF](mathphys_02/mathphys_02_handwritten.pdf) | [PDF](mathphys_02/mathphys_02_latex.pdf) |
+| 分析力学note｜虚功原理与拉格朗日方程、拉格朗日力学与变分法、有心力场与微振动 (2021-03-14) | [p/356966297](https://zhuanlan.zhihu.com/p/356966297) | [PDF](analmech/analmech_handwritten.pdf) | [PDF](analmech/analmech_latex.pdf) |
 | 固体物理note(1)｜晶体结构及其对称性 (2021-05-13) | [p/371963937](https://zhuanlan.zhihu.com/p/371963937) | [PDF](solidstate_01/solidstate_01_handwritten.pdf) | [PDF](solidstate_01/solidstate_01_latex.pdf) |
 | 固体物理note(2)｜晶体的结合与晶格动力学 (2021-05-14) | [p/372189985](https://zhuanlan.zhihu.com/p/372189985) | [PDF](solidstate_02/solidstate_02_handwritten.pdf) | [PDF](solidstate_02/solidstate_02_latex.pdf) |
 | 固体物理note(3)｜能带论、金属电子论、半导体电子论基础 (2021-05-16) | [p/372697426](https://zhuanlan.zhihu.com/p/372697426) | [PDF](solidstate_03/solidstate_03_handwritten.pdf) | [PDF](solidstate_03/solidstate_03_latex.pdf) |
+| 电动力学note｜Helmholtz定理、电磁现象普遍规律、狭义相对论、电磁波的传播、电磁波的辐射、静场和稳恒场的一般解法、李-维势、电磁质量与电磁阻尼、电磁波的散射、色散与吸收 (2021-06-02) | [p/377216315](https://zhuanlan.zhihu.com/p/377216315) | [PDF](electrodyn/electrodyn_handwritten.pdf) | [PDF](electrodyn/electrodyn_latex.pdf) |
 | 量子多体入门尝试｜二次量子化、平均场近似、绘景、时序关联函数、线性响应理论与Kubo Formalism (2021-08-17) | [p/400805743](https://zhuanlan.zhihu.com/p/400805743) | [PDF](manybody_intro/manybody_intro_handwritten.pdf) | [PDF](manybody_intro/manybody_intro_latex.pdf) |
 | 关于格林函数の一二事 (2021-10-12) | [p/420673005](https://zhuanlan.zhihu.com/p/420673005) | [PDF](greens_function/greens_function_handwritten.pdf) | [PDF](greens_function/greens_function_latex.pdf) |
 | 物理 学 家 用固体磁性指南（bushi (2021-10-15) | [p/421672565](https://zhuanlan.zhihu.com/p/421672565) | [PDF](magnetism_guide/magnetism_guide_handwritten.pdf) | [PDF](magnetism_guide/magnetism_guide_latex.pdf) |
