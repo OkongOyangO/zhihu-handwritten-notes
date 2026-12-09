@@ -7,6 +7,9 @@ each as the original handwritten pages and as a LaTeX-typeset version (slips in 
 |---|---|---|---|
 | 量子力学note(1)｜量子力学基本原理、力学量的算符表示 (2020-02-22) | [p/108514448](https://zhuanlan.zhihu.com/p/108514448) | [PDF](qm_01/qm_01_handwritten.pdf) | [PDF](qm_01/qm_01_latex.pdf) |
 | 量子力学note(2)｜海森堡绘景、中心势场问题、WKB近似方法、散射理论 (2020-05-08) | [p/139096177](https://zhuanlan.zhihu.com/p/139096177) | [PDF](qm_02/qm_02_handwritten.pdf) | [PDF](qm_02/qm_02_latex.pdf) |
+| 固体物理note(1)｜晶体结构及其对称性 (2021-05-13) | [p/371963937](https://zhuanlan.zhihu.com/p/371963937) | [PDF](solidstate_01/solidstate_01_handwritten.pdf) | [PDF](solidstate_01/solidstate_01_latex.pdf) |
+| 固体物理note(2)｜晶体的结合与晶格动力学 (2021-05-14) | [p/372189985](https://zhuanlan.zhihu.com/p/372189985) | [PDF](solidstate_02/solidstate_02_handwritten.pdf) | [PDF](solidstate_02/solidstate_02_latex.pdf) |
+| 固体物理note(3)｜能带论、金属电子论、半导体电子论基础 (2021-05-16) | [p/372697426](https://zhuanlan.zhihu.com/p/372697426) | [PDF](solidstate_03/solidstate_03_handwritten.pdf) | [PDF](solidstate_03/solidstate_03_latex.pdf) |
 | 量子多体入门尝试｜二次量子化、平均场近似、绘景、时序关联函数、线性响应理论与Kubo Formalism (2021-08-17) | [p/400805743](https://zhuanlan.zhihu.com/p/400805743) | [PDF](manybody_intro/manybody_intro_handwritten.pdf) | [PDF](manybody_intro/manybody_intro_latex.pdf) |
 | 关于格林函数の一二事 (2021-10-12) | [p/420673005](https://zhuanlan.zhihu.com/p/420673005) | [PDF](greens_function/greens_function_handwritten.pdf) | [PDF](greens_function/greens_function_latex.pdf) |
 | 物理 学 家 用固体磁性指南（bushi (2021-10-15) | [p/421672565](https://zhuanlan.zhihu.com/p/421672565) | [PDF](magnetism_guide/magnetism_guide_handwritten.pdf) | [PDF](magnetism_guide/magnetism_guide_latex.pdf) |
