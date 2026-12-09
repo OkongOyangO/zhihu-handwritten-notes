@@ -7,7 +7,9 @@ each as the original handwritten pages and as a LaTeX-typeset version (slips in 
 |---|---|---|---|
 | 量子力学note(1)｜量子力学基本原理、力学量的算符表示 (2020-02-22) | [p/108514448](https://zhuanlan.zhihu.com/p/108514448) | [PDF](qm_01/qm_01_handwritten.pdf) | [PDF](qm_01/qm_01_latex.pdf) |
 | 量子力学note(2)｜海森堡绘景、中心势场问题、WKB近似方法、散射理论 (2020-05-08) | [p/139096177](https://zhuanlan.zhihu.com/p/139096177) | [PDF](qm_02/qm_02_handwritten.pdf) | [PDF](qm_02/qm_02_latex.pdf) |
+| 基础拓扑学note(1)｜点集拓扑 (2020-11-13) | [p/287834705](https://zhuanlan.zhihu.com/p/287834705) | [PDF](topology_01/topology_01_handwritten.pdf) | [PDF](topology_01/topology_01_latex.pdf) |
 | 数理方程note(1)｜二阶常微分方程级数解法、线性偏微分方程的通解 (2020-11-23) | [p/307939435](https://zhuanlan.zhihu.com/p/307939435) | [PDF](mathphys_01/mathphys_01_handwritten.pdf) | [PDF](mathphys_01/mathphys_01_latex.pdf) |
+| 基础拓扑学note(2)｜代数拓扑——同伦论、van Kampen定理、闭曲面基本群 (2020-12-01) | [p/323169271](https://zhuanlan.zhihu.com/p/323169271) | [PDF](topology_02/topology_02_handwritten.pdf) | [PDF](topology_02/topology_02_latex.pdf) |
 | 数理方程note(2)｜分离变量法、球函数、柱函数 (2021-01-14) | [p/344393525](https://zhuanlan.zhihu.com/p/344393525) | [PDF](mathphys_02/mathphys_02_handwritten.pdf) | [PDF](mathphys_02/mathphys_02_latex.pdf) |
 | 固体物理note(1)｜晶体结构及其对称性 (2021-05-13) | [p/371963937](https://zhuanlan.zhihu.com/p/371963937) | [PDF](solidstate_01/solidstate_01_handwritten.pdf) | [PDF](solidstate_01/solidstate_01_latex.pdf) |
 | 固体物理note(2)｜晶体的结合与晶格动力学 (2021-05-14) | [p/372189985](https://zhuanlan.zhihu.com/p/372189985) | [PDF](solidstate_02/solidstate_02_handwritten.pdf) | [PDF](solidstate_02/solidstate_02_latex.pdf) |
@@ -31,6 +33,7 @@ each as the original handwritten pages and as a LaTeX-typeset version (slips in 
 | 统计力学笔记｜期末速成版 (2022-01-07) | [p/454632478](https://zhuanlan.zhihu.com/p/454632478) | [PDF](statmech_crash/statmech_crash_handwritten.pdf) | [PDF](statmech_crash/statmech_crash_latex.pdf) |
 | 有限温度量子场论笔记(1)｜统计力学回顾&虚时路径积分初步 (2022-01-17) | [p/458676312](https://zhuanlan.zhihu.com/p/458676312) | [PDF](ftqft_01/ftqft_01_handwritten.pdf) | [PDF](ftqft_01/ftqft_01_latex.pdf) |
 | 有限温度量子场论笔记(2)｜虚时路径积分-中性标量场 (2022-01-18) | [p/459145961](https://zhuanlan.zhihu.com/p/459145961) | [PDF](ftqft_02/ftqft_02_handwritten.pdf) | [PDF](ftqft_02/ftqft_02_latex.pdf) |
+| 基础拓扑学note(3)｜代数拓扑——同调群速成 (2022-01-20) | [p/459892456](https://zhuanlan.zhihu.com/p/459892456) | [PDF](topology_03/topology_03_handwritten.pdf) | [PDF](topology_03/topology_03_latex.pdf) |
 | 有限温度量子场论笔记(3)｜复标量场 (2022-01-24) | [p/460992931](https://zhuanlan.zhihu.com/p/460992931) | [PDF](ftqft_03/ftqft_03_handwritten.pdf) | [PDF](ftqft_03/ftqft_03_latex.pdf) |
 | 有限温度量子场论笔记(4)｜Dirac场和矢量场 (2022-02-14) | [p/467414194](https://zhuanlan.zhihu.com/p/467414194) | [PDF](ftqft_04/ftqft_04_handwritten.pdf) | [PDF](ftqft_04/ftqft_04_latex.pdf) |
 | 拓扑绝缘体note(1)｜从Dirac方程到边缘态 (2022-02-18) | [p/469284696](https://zhuanlan.zhihu.com/p/469284696) | [PDF](topoins_01/topoins_01_handwritten.pdf) | [PDF](topoins_01/topoins_01_latex.pdf) |
