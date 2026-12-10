@@ -14,6 +14,7 @@ each as the original handwritten pages and as a LaTeX-typeset version (slips in 
 | 基础拓扑学note(2)｜代数拓扑——同伦论、van Kampen定理、闭曲面基本群 (2020-12-01) | [p/323169271](https://zhuanlan.zhihu.com/p/323169271) | [PDF](topology_02/topology_02_handwritten.pdf) | [PDF](topology_02/topology_02_latex.pdf) |
 | 数理方程note(2)｜分离变量法、球函数、柱函数 (2021-01-14) | [p/344393525](https://zhuanlan.zhihu.com/p/344393525) | [PDF](mathphys_02/mathphys_02_handwritten.pdf) | [PDF](mathphys_02/mathphys_02_latex.pdf) |
 | 分析力学note｜虚功原理与拉格朗日方程、拉格朗日力学与变分法、有心力场与微振动 (2021-03-14) | [p/356966297](https://zhuanlan.zhihu.com/p/356966297) | [PDF](analmech/analmech_handwritten.pdf) | [PDF](analmech/analmech_latex.pdf) |
+| 樱井纯《现代量子力学》note｜基本原理、薛定谔方程、WKB近似、路径积分、规范变换、角动量理论、近似方法、对称性、二次量子化 (2021-05-01) | [p/369245513](https://zhuanlan.zhihu.com/p/369245513) | [PDF](sakurai_qm/sakurai_qm_handwritten.pdf) | [PDF](sakurai_qm/sakurai_qm_latex.pdf) |
 | 固体物理note(1)｜晶体结构及其对称性 (2021-05-13) | [p/371963937](https://zhuanlan.zhihu.com/p/371963937) | [PDF](solidstate_01/solidstate_01_handwritten.pdf) | [PDF](solidstate_01/solidstate_01_latex.pdf) |
 | 固体物理note(2)｜晶体的结合与晶格动力学 (2021-05-14) | [p/372189985](https://zhuanlan.zhihu.com/p/372189985) | [PDF](solidstate_02/solidstate_02_handwritten.pdf) | [PDF](solidstate_02/solidstate_02_latex.pdf) |
 | 固体物理note(3)｜能带论、金属电子论、半导体电子论基础 (2021-05-16) | [p/372697426](https://zhuanlan.zhihu.com/p/372697426) | [PDF](solidstate_03/solidstate_03_handwritten.pdf) | [PDF](solidstate_03/solidstate_03_latex.pdf) |
