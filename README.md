@@ -9,6 +9,7 @@ each as the original handwritten pages and as a LaTeX-typeset version (slips in 
 | 量子力学note(1)｜量子力学基本原理、力学量的算符表示 (2020-02-22) | [p/108514448](https://zhuanlan.zhihu.com/p/108514448) | [PDF](qm_01/qm_01_handwritten.pdf) | [PDF](qm_01/qm_01_latex.pdf) |
 | 量子力学note(2)｜海森堡绘景、中心势场问题、WKB近似方法、散射理论 (2020-05-08) | [p/139096177](https://zhuanlan.zhihu.com/p/139096177) | [PDF](qm_02/qm_02_handwritten.pdf) | [PDF](qm_02/qm_02_latex.pdf) |
 | 基础拓扑学note(1)｜点集拓扑 (2020-11-13) | [p/287834705](https://zhuanlan.zhihu.com/p/287834705) | [PDF](topology_01/topology_01_handwritten.pdf) | [PDF](topology_01/topology_01_latex.pdf) |
+| 热力学与统计力学note｜热力学函数、相变、线性非平衡态理论、近独立子系系统、统计系综理论、重正化群、Boltzmann方程、H定理、涨落-耗散定理 (2020-11-15) | [p/294794828](https://zhuanlan.zhihu.com/p/294794828) | [PDF](thermo_statmech/thermo_statmech_handwritten.pdf) | [PDF](thermo_statmech/thermo_statmech_latex.pdf) |
 | 数理方程note(1)｜二阶常微分方程级数解法、线性偏微分方程的通解 (2020-11-23) | [p/307939435](https://zhuanlan.zhihu.com/p/307939435) | [PDF](mathphys_01/mathphys_01_handwritten.pdf) | [PDF](mathphys_01/mathphys_01_latex.pdf) |
 | 基础拓扑学note(2)｜代数拓扑——同伦论、van Kampen定理、闭曲面基本群 (2020-12-01) | [p/323169271](https://zhuanlan.zhihu.com/p/323169271) | [PDF](topology_02/topology_02_handwritten.pdf) | [PDF](topology_02/topology_02_latex.pdf) |
 | 数理方程note(2)｜分离变量法、球函数、柱函数 (2021-01-14) | [p/344393525](https://zhuanlan.zhihu.com/p/344393525) | [PDF](mathphys_02/mathphys_02_handwritten.pdf) | [PDF](mathphys_02/mathphys_02_latex.pdf) |
