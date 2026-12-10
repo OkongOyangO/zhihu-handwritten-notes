@@ -21,6 +21,7 @@ each as the original handwritten pages and as a LaTeX-typeset version (slips in 
 | 电动力学note｜Helmholtz定理、电磁现象普遍规律、狭义相对论、电磁波的传播、电磁波的辐射、静场和稳恒场的一般解法、李-维势、电磁质量与电磁阻尼、电磁波的散射、色散与吸收 (2021-06-02) | [p/377216315](https://zhuanlan.zhihu.com/p/377216315) | [PDF](electrodyn/electrodyn_handwritten.pdf) | [PDF](electrodyn/electrodyn_latex.pdf) |
 | 量子场论入门尝试｜序言和预备知识&《简明量子场论-A. Zee》读书笔记 (2021-06-06) | [p/378250086](https://zhuanlan.zhihu.com/p/378250086) | [PDF](qft_intro/qft_intro_handwritten.pdf) | [PDF](qft_intro/qft_intro_latex.pdf) |
 | 量子多体入门尝试｜二次量子化、平均场近似、绘景、时序关联函数、线性响应理论与Kubo Formalism (2021-08-17) | [p/400805743](https://zhuanlan.zhihu.com/p/400805743) | [PDF](manybody_intro/manybody_intro_handwritten.pdf) | [PDF](manybody_intro/manybody_intro_latex.pdf) |
+| 广义相对论note｜弯曲空间张量到Einstein场方程 (2021-10-12) | [p/420549789](https://zhuanlan.zhihu.com/p/420549789) | [PDF](gr/gr_handwritten.pdf) | [PDF](gr/gr_latex.pdf) |
 | 关于格林函数の一二事 (2021-10-12) | [p/420673005](https://zhuanlan.zhihu.com/p/420673005) | [PDF](greens_function/greens_function_handwritten.pdf) | [PDF](greens_function/greens_function_latex.pdf) |
 | 物理 学 家 用固体磁性指南（bushi (2021-10-15) | [p/421672565](https://zhuanlan.zhihu.com/p/421672565) | [PDF](magnetism_guide/magnetism_guide_handwritten.pdf) | [PDF](magnetism_guide/magnetism_guide_latex.pdf) |
 | 冷原子物理Note(1)｜单原子光谱 & 二体问题 (2021-12-02) | [p/440330055](https://zhuanlan.zhihu.com/p/440330055) | [PDF](coldatom_01/coldatom_01_handwritten.pdf) | [PDF](coldatom_01/coldatom_01_latex.pdf) |
